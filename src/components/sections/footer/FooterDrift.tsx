@@ -27,9 +27,9 @@ export default function FooterDrift({
         <div className="col-span-2 grid content-start gap-[1.125rem] lg:col-span-1">
           <a href="#home" className="flex items-center text-[length:var(--text-body)]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[2rem] w-auto max-w-[14rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[3.5rem] w-auto max-w-[16rem] object-contain" />
             ) : (
-              <TrumbleLogo className="text-sm lg:text-base leading-[0.85]" />
+              <TrumbleLogo className="text-2xl sm:text-3xl lg:text-4xl leading-[0.85]" />
             )}
           </a>
           {note && <p className="max-w-[18.75rem] text-balance text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em]">{note}</p>}
