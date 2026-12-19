@@ -277,7 +277,7 @@ const ServicesTiltCards = ({
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
     renderer.setScissorTest(true);
 
-    const tint = new THREE.Color("#ba75ff");
+    const tint = new THREE.Color("#FF5A1F");
 
     const isMobile = window.innerWidth < 768;
     const SHAPE_W = 3.1;
