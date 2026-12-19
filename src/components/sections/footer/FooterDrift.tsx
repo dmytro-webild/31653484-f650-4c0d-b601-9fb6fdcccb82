@@ -24,15 +24,15 @@ export default function FooterDrift({
   return (
     <footer aria-label="Footer" className={`relative pb-[var(--gutter)] ${className ?? ""}`}>
       <div className="mx-auto grid w-[var(--container)] grid-cols-2 gap-8 border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-[1.375rem] backdrop-blur-[14px] lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:p-8">
-        <div className="col-span-2 grid content-start gap-[1.125rem] lg:col-span-1">
-          <a href="#home" className="flex items-center text-[length:var(--text-body)]">
+        <div className="col-span-2 grid content-start justify-items-start text-left gap-[1.25rem] lg:col-span-1">
+          <a href="#home" className="flex items-center justify-start text-left shrink-0">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[3.5rem] w-auto max-w-[16rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[5rem] w-auto max-w-[22rem] object-contain" />
             ) : (
-              <TrumbleLogo className="text-2xl sm:text-3xl lg:text-4xl leading-[0.85]" />
+              <TrumbleLogo className="text-5xl sm:text-6xl lg:text-7xl leading-[0.85] text-left" />
             )}
           </a>
-          {note && <p className="max-w-[18.75rem] text-balance text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em]">{note}</p>}
+          {note && <p className="max-w-[20rem] text-left text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em]">{note}</p>}
         </div>
         {columns.map((col) => (
           <div key={col.title}>
