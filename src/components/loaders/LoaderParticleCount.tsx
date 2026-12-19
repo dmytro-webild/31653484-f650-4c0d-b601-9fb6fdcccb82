@@ -64,8 +64,8 @@ export default function LoaderParticleCount({ label = "Particles live", count, i
         transition={{ duration: 0.5, delay: introDelay, ease: EASE }}
         className="mx-auto flex h-full w-[var(--container)] flex-col justify-between py-7"
       >
-        <div className="flex items-center text-[length:var(--text-body)]">
-          <TrumbleLogo className="text-xl sm:text-2xl lg:text-3xl leading-[0.85]" />
+        <div className="flex items-center justify-start text-left">
+          <TrumbleLogo className="text-3xl sm:text-4xl lg:text-5xl leading-[0.85]" />
         </div>
         <div className="grid gap-1.5">
           <p ref={numRef} className="border-l border-muted-foreground pl-3.5 text-[length:var(--text-display)] font-light tabular-nums leading-none tracking-[-0.035em]">
