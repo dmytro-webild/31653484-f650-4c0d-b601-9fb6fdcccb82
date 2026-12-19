@@ -34,6 +34,10 @@ export default function HomePage() {
             text: "Start Your Project",
             href: "#contact"
           }}
+          secondaryButton={{
+            text: "Book a Free Consultation",
+            href: "#contact"
+          }}
           introDelay={1.4}
         />
       </div>
@@ -201,14 +205,8 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactInlineField" data-webild-section-id="ContactInlineField-1" data-section="contact">
         <ContactInlineField
-          title="Let's create."
-          namePlaceholder="Your name"
-          emailPlaceholder="Your email"
-          buttonText="Let’s Build It"
-          successText="Thank you. We will be in touch shortly."
-          errorText="Please enter a valid email address."
-          sendingText="Sending..."
-          sendErrorText="Something went wrong. Please try again."
+          title="Let’s Build Something Extraordinary."
+          description="Have an idea, a business, or a project in mind? Tell us what you’re looking for, and let’s explore what’s possible."
         />
       </div>
     </>
