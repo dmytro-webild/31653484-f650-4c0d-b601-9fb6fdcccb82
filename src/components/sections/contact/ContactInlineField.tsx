@@ -3,6 +3,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import BlurReveal from "@/components/kit/BlurReveal";
 import { useSiteForm } from "@/components/kit/submitForm";
+import { addLead } from "@/utils/leadsStore";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -37,11 +38,22 @@ const ContactInlineField = ({
   const form = useSiteForm((fields) => onSubmit?.({ name: (fields.name ?? "").trim(), email: (fields.email ?? "").trim() }));
 
   const submit = (event: FormEvent<HTMLFormElement>) => {
-    const email = String(new FormData(event.currentTarget).get("email") ?? "").trim();
+    const formData = new FormData(event.currentTarget);
+    const name = String(formData.get("name") ?? "").trim();
+    const email = String(formData.get("email") ?? "").trim();
     const ok = /.+@.+\..+/.test(email);
     setInvalid(!ok);
-    if (ok) form.onSubmit(event);
-    else event.preventDefault();
+    if (ok) {
+      addLead({
+        name: name || "Website Inquiry",
+        email,
+        message: `Inquiry submitted via public site contact form by ${name || email}.`,
+        service: "Web Design",
+      });
+      form.onSubmit(event);
+    } else {
+      event.preventDefault();
+    }
   };
 
   return (
