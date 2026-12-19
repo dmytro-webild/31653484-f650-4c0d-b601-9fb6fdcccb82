@@ -32,12 +32,12 @@ export default function FooterDrift({
               <TrumbleLogo className="text-5xl sm:text-6xl lg:text-7xl leading-[0.85] text-left" />
             )}
           </a>
-          {note && <p className="max-w-[20rem] text-left text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em]">{note}</p>}
+          {note && <p className="max-w-[22rem] text-left text-sm leading-relaxed text-muted-foreground tracking-[0.02em]">{note}</p>}
         </div>
         {columns.map((col) => (
           <div key={col.title}>
-            <h3 className="mb-[1.125rem] font-sans text-[length:var(--text-label)] font-normal uppercase leading-[1.35] tracking-[0.04em]">{col.title}</h3>
-            <ul className="grid gap-2.5 text-[length:var(--text-small)] text-muted-foreground">
+            <h3 className="mb-[1.125rem] font-sans text-sm font-semibold uppercase leading-[1.35] tracking-[0.04em] text-foreground">{col.title}</h3>
+            <ul className="grid gap-2.5 text-sm sm:text-base text-muted-foreground">
               {col.links.map((link) => (
                 <li key={link.text}>
                   <a href={link.href} className="transition-colors duration-300 hover:text-foreground">
@@ -48,7 +48,7 @@ export default function FooterDrift({
             </ul>
           </div>
         ))}
-        {copyright && <p className="col-span-2 border-t border-border pt-6 font-mono text-[length:var(--text-label)] text-muted-foreground lg:col-span-4">{copyright}</p>}
+        {copyright && <p className="col-span-2 border-t border-border pt-6 font-mono text-sm text-muted-foreground lg:col-span-4">{copyright}</p>}
       </div>
     </footer>
   );

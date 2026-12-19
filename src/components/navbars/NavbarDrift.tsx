@@ -41,7 +41,7 @@ export default function NavbarDrift({
           </a>
           <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
             {navItems.map((item) => (
-              <a key={item.href + item.name} href={item.href} className="whitespace-nowrap text-[length:var(--text-small)] text-muted-foreground transition-colors duration-300 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none">
+              <a key={item.href + item.name} href={item.href} className="whitespace-nowrap text-base font-medium text-muted-foreground transition-colors duration-300 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none">
                 {item.name}
               </a>
             ))}

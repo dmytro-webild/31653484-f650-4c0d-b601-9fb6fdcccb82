@@ -13,7 +13,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe";
+type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe" | "sparkle";
 
 export type Service = {
   title: string;
@@ -38,39 +38,46 @@ type ServicesTiltCardsProps = {
 
 const DEFAULT_SERVICES: Service[] = [
   {
-    title: "Web Design",
-    description: "Beautiful, responsive websites built to convert.",
+    title: "Web & Digital Experiences",
+    description: "High-converting, responsive websites and digital platforms built to elevate your brand.",
     href: "#contact",
-    linkText: "Explore design",
+    linkText: "Build Your Website",
     shape: "screen",
   },
   {
-    title: "App Development",
-    description: "Modern mobile and web applications with exceptional user experiences.",
+    title: "Apps & Software",
+    description: "Modern mobile applications and web software engineered for seamless user experiences.",
     href: "#contact",
-    linkText: "Build your app",
+    linkText: "Develop Your App",
     shape: "code",
   },
   {
-    title: "Content Creation",
-    description: "Engaging digital content that captures attention.",
+    title: "Brand & Identity",
+    description: "Strategic visual identity, logo design, brand positioning, and digital design systems.",
     href: "#contact",
-    linkText: "Create content",
+    linkText: "Craft Your Brand",
     shape: "pen",
   },
   {
-    title: "Media Production",
-    description: "Professional video, storytelling, and digital media.",
+    title: "Content & Media",
+    description: "Engaging digital storytelling, motion graphics, and high-impact media production.",
     href: "#contact",
-    linkText: "Start production",
+    linkText: "Produce Content",
     shape: "globe",
   },
   {
-    title: "Ad Creative",
-    description: "High-impact advertising designed to drive engagement.",
+    title: "Marketing & Growth",
+    description: "Data-driven ad campaigns and performance marketing strategies designed to scale.",
     href: "#contact",
-    linkText: "Launch campaign",
+    linkText: "Scale Growth",
     shape: "chart",
+  },
+  {
+    title: "AI & Automation",
+    description: "Intelligent AI integrations, custom automation workflows, and smart digital systems.",
+    href: "#contact",
+    linkText: "Automate Workflows",
+    shape: "sparkle",
   },
 ];
 
@@ -176,17 +183,30 @@ const DRAW: Record<ParticleShape, (ctx: CanvasRenderingContext2D) => void> = {
     ctx.lineTo(402, 346);
     ctx.stroke();
   },
+  sparkle: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(256, 96);
+    ctx.quadraticCurveTo(256, 256, 416, 256);
+    ctx.quadraticCurveTo(256, 256, 256, 416);
+    ctx.quadraticCurveTo(256, 256, 96, 256);
+    ctx.quadraticCurveTo(256, 256, 256, 96);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  },
 };
 
 function getShapeForItem(item: Service, index: number): ParticleShape {
   if (item.shape) return item.shape;
   const title = item.title.toLowerCase();
-  if (title.includes("web") || title.includes("site")) return "screen";
-  if (title.includes("app") || title.includes("code") || title.includes("dev")) return "code";
-  if (title.includes("content") || title.includes("design") || title.includes("writing")) return "pen";
+  if (title.includes("ai") || title.includes("automation") || title.includes("smart")) return "sparkle";
+  if (title.includes("web") || title.includes("site") || title.includes("digital")) return "screen";
+  if (title.includes("app") || title.includes("code") || title.includes("dev") || title.includes("software")) return "code";
+  if (title.includes("brand") || title.includes("identity") || title.includes("content") || title.includes("design")) return "pen";
   if (title.includes("media") || title.includes("video") || title.includes("global")) return "globe";
-  if (title.includes("ad") || title.includes("chart") || title.includes("analytic") || title.includes("growth")) return "chart";
-  const shapes: ParticleShape[] = ["screen", "code", "pen", "globe", "chart", "bag"];
+  if (title.includes("ad") || title.includes("chart") || title.includes("growth") || title.includes("marketing")) return "chart";
+  const shapes: ParticleShape[] = ["screen", "code", "pen", "globe", "chart", "sparkle"];
   return shapes[index % shapes.length];
 }
 
@@ -481,7 +501,7 @@ const ServicesTiltCards = ({
     };
   }, [items, still]);
 
-  const spans = ["md:col-span-4", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
+  const spans = ["md:col-span-3 lg:col-span-2", "md:col-span-3 lg:col-span-2", "md:col-span-3 lg:col-span-2", "md:col-span-3 lg:col-span-2", "md:col-span-3 lg:col-span-2", "md:col-span-3 lg:col-span-2"];
 
   return (
     <section aria-label={ariaLabel ?? title} className={cn("relative py-[var(--section-space)] text-foreground", className)}>

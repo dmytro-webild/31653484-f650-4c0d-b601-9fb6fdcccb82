@@ -22,6 +22,10 @@ export default function Layout() {
               href: "#model",
             },
             {
+              name: "Creative Lab",
+              href: "#creative-lab",
+            },
+            {
               name: "FAQ",
               href: "#faq",
             },
@@ -44,19 +48,27 @@ export default function Layout() {
               title: "Services",
               links: [
                 {
-                  text: "Web Design",
+                  text: "Web & Digital",
                   href: "#services",
                 },
                 {
-                  text: "App Development",
+                  text: "Apps & Software",
                   href: "#services",
                 },
                 {
-                  text: "Content Creation",
+                  text: "Brand & Identity",
                   href: "#services",
                 },
                 {
-                  text: "Media Production",
+                  text: "Content & Media",
+                  href: "#services",
+                },
+                {
+                  text: "Marketing & Growth",
+                  href: "#services",
+                },
+                {
+                  text: "AI & Automation",
                   href: "#services",
                 },
               ],
@@ -69,16 +81,16 @@ export default function Layout() {
                   href: "#home",
                 },
                 {
-                  text: "Portfolio",
-                  href: "#model",
-                },
-                {
                   text: "Our Process",
                   href: "#process",
                 },
                 {
-                  text: "Client Voices",
-                  href: "#testimonial",
+                  text: "Portfolio",
+                  href: "#model",
+                },
+                {
+                  text: "Creative Lab",
+                  href: "#creative-lab",
                 },
               ],
             },
