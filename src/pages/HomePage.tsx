@@ -1,4 +1,5 @@
 import HeroDrift from "@/components/sections/hero/HeroDrift";
+import AboutSection from "@/components/sections/about/AboutSection";
 import ServicesTiltCards from "@/components/sections/features/ServicesTiltCards";
 import ProcessFillSteps from "@/components/sections/features/ProcessFillSteps";
 import AboutParticleShape from "@/components/sections/about/AboutParticleShape";
@@ -24,7 +25,7 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
           title="WE BUILD WHAT’S NEXT."
-          description="Bold websites. Powerful apps. Scroll-stopping content. Digital experiences engineered to stand out."
+          description="From powerful websites and intelligent applications to memorable digital content, Trumble Media turns ambitious ideas into useful digital experiences. We combine design, technology, and strategy to help businesses connect with customers and grow."
           tags={[
             "Creative Technology",
             "App Development",
@@ -39,6 +40,16 @@ export default function HomePage() {
             href: "#contact"
           }}
           introDelay={1.4}
+        />
+      </div>
+
+      <div id="about" data-webild-section="AboutSection" data-webild-section-id="AboutSection-1" data-section="about">
+        <AboutSection
+          tag="ABOUT TRUMBLE MEDIA"
+          title="Creative Thinking. Technical Execution."
+          description="Trumble Media brings website development, software, branding, media production, digital marketing, and AI automation together in one creative technology company. Whether you’re launching a business, refreshing an established brand, or exploring a new idea, we focus on thoughtful design, practical functionality, and solutions tailored to your goals."
+          buttonText="Discuss Your Project"
+          buttonHref="#contact"
         />
       </div>
 

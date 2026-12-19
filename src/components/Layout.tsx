@@ -10,6 +10,10 @@ export default function Layout() {
           brand="Trumble Media"
           navItems={[
             {
+              name: "About",
+              href: "#about",
+            },
+            {
               name: "Services",
               href: "#services",
             },
@@ -79,6 +83,10 @@ export default function Layout() {
                 {
                   text: "Overview",
                   href: "#home",
+                },
+                {
+                  text: "About Us",
+                  href: "#about",
                 },
                 {
                   text: "Our Process",

@@ -39,42 +39,48 @@ type ServicesTiltCardsProps = {
 const DEFAULT_SERVICES: Service[] = [
   {
     title: "Web & Digital Experiences",
-    description: "High-converting, responsive websites and digital platforms built to elevate your brand.",
+    description:
+      "Custom business websites, online stores, landing pages, and interactive experiences designed to reflect your brand and make it easy for customers to take action. We prioritize responsive design, clarity, accessibility, and performance.",
     href: "#contact",
     linkText: "Build Your Website",
     shape: "screen",
   },
   {
     title: "Apps & Software",
-    description: "Modern mobile applications and web software engineered for seamless user experiences.",
+    description:
+      "Mobile apps, web applications, client portals, dashboards, and custom tools built around real business needs. We focus on intuitive interfaces and dependable workflows, from early planning through development.",
     href: "#contact",
     linkText: "Develop Your App",
     shape: "code",
   },
   {
     title: "Brand & Identity",
-    description: "Strategic visual identity, logo design, brand positioning, and digital design systems.",
+    description:
+      "Logos, visual identities, brand guidelines, and marketing assets that help businesses look consistent and recognizable across websites, social channels, and customer touchpoints.",
     href: "#contact",
     linkText: "Craft Your Brand",
     shape: "pen",
   },
   {
     title: "Content & Media",
-    description: "Engaging digital storytelling, motion graphics, and high-impact media production.",
+    description:
+      "Short-form videos, social content, promotional creative, motion graphics, and digital storytelling that communicate your message and give your audience a reason to pay attention.",
     href: "#contact",
     linkText: "Produce Content",
     shape: "globe",
   },
   {
     title: "Marketing & Growth",
-    description: "Data-driven ad campaigns and performance marketing strategies designed to scale.",
+    description:
+      "Digital advertising creative, campaign strategy, search visibility, social media support, and lead-generation experiences designed to help you reach relevant audiences and measure results.",
     href: "#contact",
     linkText: "Scale Growth",
     shape: "chart",
   },
   {
     title: "AI & Automation",
-    description: "Intelligent AI integrations, custom automation workflows, and smart digital systems.",
+    description:
+      "Website assistants, lead follow-up workflows, scheduling automations, and custom integrations that can reduce repetitive tasks and make customer interactions more efficient.",
     href: "#contact",
     linkText: "Automate Workflows",
     shape: "sparkle",
