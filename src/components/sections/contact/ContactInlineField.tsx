@@ -8,12 +8,12 @@ import { Check, Sparkles } from "lucide-react";
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 const SERVICE_OPTIONS = [
-  "Website Design & Development",
-  "App & Software Development",
-  "Branding & Graphic Design",
-  "Content & Media Production",
-  "Digital Marketing & Advertising",
-  "AI & Business Automation",
+  "Web & Digital Experiences",
+  "Apps & Software",
+  "Brand & Identity",
+  "Content & Media",
+  "Marketing & Growth",
+  "AI & Automation",
   "Not Sure / Need Guidance",
 ];
 
@@ -98,7 +98,7 @@ export default function ContactInlineField({
       <div className="kit-card mx-auto flex w-[var(--container)] flex-col gap-10 p-6 lg:p-12">
         {/* Header */}
         <div className="flex flex-col items-center text-center gap-4 max-w-3xl mx-auto">
-          <BlurReveal delay={0.1} className="inline-flex items-center gap-2 px-3 py-1 text-xs font-mono uppercase tracking-widest text-accent border border-accent/30 bg-accent/10 rounded-full">
+          <BlurReveal delay={0.1} className="inline-flex items-center gap-2 px-3.5 py-1 text-xs font-mono uppercase tracking-widest text-accent border border-accent/30 bg-accent/10 rounded-full">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Consultation & Lead Capture</span>
           </BlurReveal>
@@ -107,7 +107,7 @@ export default function ContactInlineField({
             {title}
           </BlurReveal>
 
-          <BlurReveal as="p" delay={0.2} className="text-balance text-muted-foreground text-[length:var(--text-body)] max-w-2xl">
+          <BlurReveal as="p" delay={0.2} className="text-balance text-muted-foreground text-base sm:text-lg max-w-2xl">
             {description}
           </BlurReveal>
         </div>
@@ -126,7 +126,7 @@ export default function ContactInlineField({
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Full Name */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="fullName" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="fullName" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Full Name <span className="text-accent">*</span>
                 </label>
                 <input
@@ -135,14 +135,14 @@ export default function ContactInlineField({
                   type="text"
                   required
                   placeholder="Nicholas Trumble"
-                  className="h-12 px-4 rounded-none border border-border bg-foreground/5 text-foreground placeholder:text-muted-foreground/60 text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white placeholder:text-muted-foreground/70 text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                   onChange={() => setValidationError(null)}
                 />
               </div>
 
               {/* Business Name */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="businessName" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="businessName" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Business Name
                 </label>
                 <input
@@ -150,13 +150,13 @@ export default function ContactInlineField({
                   name="businessName"
                   type="text"
                   placeholder="Trumble Media"
-                  className="h-12 px-4 rounded-none border border-border bg-foreground/5 text-foreground placeholder:text-muted-foreground/60 text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white placeholder:text-muted-foreground/70 text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                 />
               </div>
 
               {/* Email Address */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="email" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="email" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Email Address <span className="text-accent">*</span>
                 </label>
                 <input
@@ -165,14 +165,14 @@ export default function ContactInlineField({
                   type="email"
                   required
                   placeholder="nicholas@trumblemedia.com"
-                  className="h-12 px-4 rounded-none border border-border bg-foreground/5 text-foreground placeholder:text-muted-foreground/60 text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white placeholder:text-muted-foreground/70 text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                   onChange={() => setValidationError(null)}
                 />
               </div>
 
               {/* Phone Number */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="phone" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="phone" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Phone Number
                 </label>
                 <input
@@ -180,7 +180,7 @@ export default function ContactInlineField({
                   name="phone"
                   type="tel"
                   placeholder=""
-                  className="h-12 px-4 rounded-none border border-border bg-foreground/5 text-foreground placeholder:text-muted-foreground/60 text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white placeholder:text-muted-foreground/70 text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                 />
               </div>
             </div>
@@ -188,7 +188,7 @@ export default function ContactInlineField({
             {/* Services Selection (Multi-select) */}
             <div className="flex flex-col gap-3">
               <div className="flex items-center justify-between">
-                <label className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Services Interested In <span className="text-accent">*</span>
                 </label>
                 <span className="text-[11px] font-mono text-muted-foreground">
@@ -208,7 +208,7 @@ export default function ContactInlineField({
                         "inline-flex items-center gap-2 px-4 py-2.5 text-xs font-mono transition-all duration-200 border cursor-pointer select-none",
                         active
                           ? "bg-accent text-accent-foreground border-accent font-semibold shadow-lg shadow-accent/20"
-                          : "bg-foreground/5 text-muted-foreground border-border hover:border-accent/50 hover:text-foreground"
+                          : "bg-[#121418] text-gray-300 border-[#2D313A] hover:border-accent/50 hover:text-white"
                       )}
                     >
                       <span className={cn(
@@ -228,18 +228,18 @@ export default function ContactInlineField({
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Estimated Budget */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="estimatedBudget" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="estimatedBudget" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Estimated Budget
                 </label>
                 <select
                   id="estimatedBudget"
                   name="estimatedBudget"
                   defaultValue=""
-                  className="h-12 px-4 rounded-none border border-border bg-background text-foreground text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                 >
-                  <option value="" disabled className="bg-background text-muted-foreground">Select estimated budget...</option>
+                  <option value="" disabled className="bg-[#121418] text-muted-foreground">Select estimated budget...</option>
                   {BUDGET_OPTIONS.map((opt) => (
-                    <option key={opt} value={opt} className="bg-background text-foreground">
+                    <option key={opt} value={opt} className="bg-[#121418] text-white">
                       {opt}
                     </option>
                   ))}
@@ -248,18 +248,18 @@ export default function ContactInlineField({
 
               {/* Desired Timeline */}
               <div className="flex flex-col gap-2">
-                <label htmlFor="desiredTimeline" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                <label htmlFor="desiredTimeline" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                   Desired Timeline
                 </label>
                 <select
                   id="desiredTimeline"
                   name="desiredTimeline"
                   defaultValue=""
-                  className="h-12 px-4 rounded-none border border-border bg-background text-foreground text-sm focus:border-accent focus:outline-none transition-colors"
+                  className="h-12 px-4 rounded-none border border-[#2D313A] bg-[#121418] text-white text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors"
                 >
-                  <option value="" disabled className="bg-background text-muted-foreground">Select desired timeline...</option>
+                  <option value="" disabled className="bg-[#121418] text-muted-foreground">Select desired timeline...</option>
                   {TIMELINE_OPTIONS.map((opt) => (
-                    <option key={opt} value={opt} className="bg-background text-foreground">
+                    <option key={opt} value={opt} className="bg-[#121418] text-white">
                       {opt}
                     </option>
                   ))}
@@ -269,7 +269,7 @@ export default function ContactInlineField({
 
             {/* Project Description */}
             <div className="flex flex-col gap-2">
-              <label htmlFor="projectDescription" className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+              <label htmlFor="projectDescription" className="text-xs font-mono uppercase tracking-wider text-gray-200 font-medium">
                 Project Description <span className="text-accent">*</span>
               </label>
               <textarea
@@ -278,7 +278,7 @@ export default function ContactInlineField({
                 required
                 rows={4}
                 placeholder="Tell us about your project, goals, key requirements, and target timeline..."
-                className="p-4 rounded-none border border-border bg-foreground/5 text-foreground placeholder:text-muted-foreground/60 text-sm focus:border-accent focus:outline-none transition-colors resize-y min-h-[120px]"
+                className="p-4 rounded-none border border-[#2D313A] bg-[#121418] text-white placeholder:text-muted-foreground/70 text-sm sm:text-base focus:border-accent focus:bg-[#181B22] focus:outline-none transition-colors resize-y min-h-[120px]"
                 onChange={() => setValidationError(null)}
               />
             </div>
@@ -308,11 +308,11 @@ export default function ContactInlineField({
               <button
                 type="submit"
                 disabled={form.sending || form.sent}
-                className="w-full sm:w-auto min-w-[220px] group flex gap-1.5 cursor-pointer disabled:opacity-50"
+                className="w-full sm:w-auto min-w-[240px] group flex gap-1.5 cursor-pointer disabled:opacity-50"
               >
                 <div className="btn-primary flex-1">
                   <p className="btn-label">
-                    {form.sending ? "Submitting Inquiry..." : form.sent ? "Inquiry Sent" : "Start Your Project"}
+                    {form.sending ? "Sending Inquiry..." : form.sent ? "Inquiry Sent" : "Send My Project Inquiry"}
                   </p>
                 </div>
                 <div className="btn-primary btn-star shrink-0" aria-hidden="true">

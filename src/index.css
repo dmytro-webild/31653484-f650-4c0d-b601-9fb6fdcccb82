@@ -41,9 +41,9 @@
   --particle-b: #FFB067;
   --particle-c: #FFFFFF;
   --particle-d: #A8ADB5;
-  --aurora-1: rgba(255, 90, 31, 0.25);
-  --aurora-2: rgba(255, 176, 103, 0.2);
-  --aurora-3: rgba(23, 25, 29, 0.5);
+  --aurora-1: rgba(255, 90, 31, 0.16);
+  --aurora-2: rgba(23, 25, 29, 0.7);
+  --aurora-3: rgba(8, 9, 11, 0.85);
 
   --font-heading: "Space Grotesk", sans-serif;
   --font-body: "Inter", sans-serif;
@@ -55,10 +55,10 @@
   --text-h1: clamp(2.5rem, 1.5rem + 3.4vw, 4.625rem);
   --text-h2: clamp(2.125rem, 1.5rem + 2vw, 3.375rem);
   --text-h3: clamp(1.625rem, 1.3rem + 0.9vw, 2.25rem);
-  --text-body-lg: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
-  --text-body: 0.9375rem;
-  --text-small: 0.875rem;
-  --text-label: 0.8125rem;
+  --text-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --text-body: 1rem;
+  --text-small: 0.9375rem;
+  --text-label: 0.875rem;
   --label-tracking: 0.04em;
   --label-case: uppercase;
 
