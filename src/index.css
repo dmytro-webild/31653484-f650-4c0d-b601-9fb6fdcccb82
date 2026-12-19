@@ -1,0 +1,333 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Syne:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+@import "./styles/animations.css";
+@import "./styles/masks.css";
+
+@theme {
+  --breakpoint-lg: 55rem;
+}
+
+/* webild:theme-ai */
+:root {
+  --primary-cta: #7b2cbf;
+  --primary-cta-text: #d3d3d3;
+  --secondary-cta: #002ab3;
+  --secondary-cta-text: #ffffff;
+  --background-accent: #9f57e9;
+
+  --background: #050505;
+  --foreground: #ffffff;
+  --card: #ffffff;
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --primary: var(--primary-cta);
+  --primary-foreground: var(--primary-cta-text);
+  --secondary: var(--secondary-cta);
+  --secondary-foreground: var(--secondary-cta-text);
+  --muted: #171717;
+  --muted-foreground: #a9a9a9;
+  --accent: var(--background-accent);
+  --accent-foreground: #101010;
+  --deep: #0a0a0a;
+  --deep-foreground: #ffffff;
+  --destructive: #ff6b6b;
+  --destructive-foreground: #020405;
+  --border: #2e2e2e;
+  --input: #2e2e2e;
+  --ring: var(--primary-cta);
+
+  --particle-a: #dbafff;
+  --particle-b: #a34bf5;
+  --particle-c: #d091ff;
+  --particle-d: #a55bef;
+  --aurora-1: #5f4d76;
+  --aurora-2: #866ea6;
+  --aurora-3: #461f6b;
+
+  --font-heading: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-label: "Geist Mono", ui-monospace, Menlo, monospace;
+  --heading-weight: 300;
+  --heading-tracking: -0.035em;
+  --heading-leading: 0.98;
+  --text-display: clamp(2.875rem, 1.6rem + 4.2vw, 5.5rem);
+  --text-h1: clamp(2.5rem, 1.5rem + 3.4vw, 4.625rem);
+  --text-h2: clamp(2.125rem, 1.5rem + 2vw, 3.375rem);
+  --text-h3: clamp(1.625rem, 1.3rem + 0.9vw, 2.25rem);
+  --text-body-lg: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+  --text-body: 0.9375rem;
+  --text-small: 0.875rem;
+  --text-label: 0.8125rem;
+  --label-tracking: 0.02em;
+  --label-case: uppercase;
+
+  --gutter: clamp(1.125rem, 0.4rem + 2.2vw, 2.125rem);
+  --max-w: 1280px;
+  --container: min(100% - 2 * var(--gutter), var(--max-w));
+  --section-space: clamp(5rem, 3.6rem + 4.4vw, 9rem);
+  --gap: clamp(1.25rem, 0.9rem + 1.2vw, 2.5rem);
+  --grid-columns: 12;
+
+  --radius: 0rem;
+  --radius-card: 0rem;
+  --radius-button: 0rem;
+  --radius-image: 0rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.3s;
+  --dur-base: 0.6s;
+  --dur-slow: 1s;
+  --reveal-distance: 1.375rem;
+
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-deep: var(--deep);
+  --color-deep-foreground: var(--deep-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-label);
+
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+    outline-color: color-mix(in srgb, var(--color-ring) 40%, transparent);
+  }
+
+  html {
+    background-color: var(--background);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: var(--heading-weight);
+    letter-spacing: var(--heading-tracking);
+    line-height: var(--heading-leading);
+  }
+}
+
+@layer components {
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0 clamp(1.5rem, 0.6rem + 3vw, 3.5rem);
+    border-radius: var(--radius-button);
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out);
+  }
+
+  .btn-primary {
+    background: #ffffff;
+    color: var(--primary-foreground);
+  }
+
+  .btn-primary:hover,
+  .btn-primary:focus-visible {
+    background: #dcdcdc;
+    outline: none;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    box-shadow: inset 0 0 0 1px #ffffff;
+  }
+
+  .btn-secondary:hover,
+  .btn-secondary:focus-visible {
+    background: #ffffff;
+    color: var(--primary-foreground);
+    outline: none;
+  }
+
+  .btn-star {
+    width: 3rem;
+    padding: 0;
+  }
+
+  .btn-star svg {
+    width: 1.375rem;
+    height: 1.375rem;
+    transition: transform var(--dur-base) var(--ease-out);
+  }
+
+  .btn-star:hover svg,
+  .btn-star:focus-visible svg {
+    transform: rotate(90deg);
+  }
+
+  .btn-label {
+    margin: 0;
+  }
+
+  .btn-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-body);
+    font-size: var(--text-small);
+    line-height: 1.2;
+    color: currentColor;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    padding-bottom: 0.25rem;
+    transition: background-size var(--dur-base) var(--ease-out);
+  }
+
+  .btn-link:hover,
+  .btn-link:focus-visible {
+    background-size: 100% 1px;
+    outline: none;
+  }
+
+  .kit-card {
+    background: color-mix(in srgb, var(--background) 85%, transparent);
+    color: var(--foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .kit-pattern {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  main:has(> .kit-pattern) {
+    position: relative;
+    isolation: isolate;
+  }
+
+  [data-pattern="grid"] .kit-pattern {
+    display: block;
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--foreground) 5%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--foreground) 5%, transparent) 1px, transparent 1px);
+    background-size: 7.5rem 7.5rem;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 70%);
+  }
+
+  .drift-aurora > div {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    will-change: transform;
+  }
+
+  .drift-aurora > div:nth-child(1) {
+    width: 70vw;
+    height: 40vw;
+    left: -20vw;
+    top: -14vw;
+    background: var(--aurora-1);
+    opacity: 0.55;
+    animation: drift-a 26s ease-in-out infinite alternate;
+  }
+
+  .drift-aurora > div:nth-child(2) {
+    width: 60vw;
+    height: 34vw;
+    right: -22vw;
+    bottom: -12vw;
+    background: var(--aurora-2);
+    opacity: 0.45;
+    animation: drift-b 32s ease-in-out infinite alternate;
+  }
+
+  .drift-aurora > div:nth-child(3) {
+    width: 46vw;
+    height: 30vw;
+    left: 30vw;
+    top: 40vh;
+    background: var(--aurora-3);
+    opacity: 0.35;
+    animation: drift-a 38s ease-in-out infinite alternate-reverse;
+  }
+}
+
+@keyframes drift-a {
+  to {
+    transform: translate(14vw, 8vh) rotate(12deg);
+  }
+}
+
+@keyframes drift-b {
+  to {
+    transform: translate(-12vw, -10vh) rotate(-10deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary,
+  .btn-secondary,
+  .btn-star svg,
+  .btn-link,
+  .kit-card {
+    transition: none;
+  }
+
+  .drift-aurora > div {
+    animation: none;
+  }
+}
