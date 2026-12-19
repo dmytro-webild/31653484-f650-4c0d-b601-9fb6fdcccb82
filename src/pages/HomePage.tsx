@@ -144,7 +144,7 @@ export default function HomePage() {
               name: "Michael C.",
               role: "CEO, GrowthSystems",
               imageSrc: "https://img.b2bpic.net/free-photo/portrait-male-dressed-stylish-blue-suit-grey-background_613910-13647.jpg",
-              imageAlt: "Portrait of a male dressed in a stylish blue suit over grey background."
+              imageAlt: "Portrait of a male dressed in a stylish dark suit over grey background."
             },
             {
               quote: "From high-impact video production to social content creation, Trumble Media crafted a visual story that made our brand launch unforgettable.",

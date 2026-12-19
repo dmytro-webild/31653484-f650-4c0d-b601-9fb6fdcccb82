@@ -73,7 +73,7 @@ vec3 role(int k, out vec3 col){
     return p;
   }
   vec3 p = k == 2 ? aStars : aClose; p.z += mod(t * .6 + aSeed.x * 12., 12.) - 13.;
-  col = mix(vec3(.75, .85, 1.), teal, aSeed.y);
+  col = mix(vec3(.66, .68, .71), teal, aSeed.y);
   return p;
 }
 void main(){
