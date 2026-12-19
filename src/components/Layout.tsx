@@ -1,8 +1,14 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 import NavbarDrift from "@/components/navbars/NavbarDrift";
 import FooterDrift from "@/components/sections/footer/FooterDrift";
 
 export default function Layout() {
+  const location = useLocation();
+
+  if (location.pathname.startsWith("/admin")) {
+    return <Outlet />;
+  }
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
@@ -11,24 +17,24 @@ export default function Layout() {
           navItems={[
             {
               name: "Services",
-              href: "#services"
+              href: "#services",
             },
             {
               name: "Process",
-              href: "#process"
+              href: "#process",
             },
             {
               name: "Work",
-              href: "#model"
+              href: "#model",
             },
             {
               name: "FAQ",
-              href: "#faq"
-            }
+              href: "#faq",
+            },
           ]}
           primaryButton={{
             text: "Start Project",
-            href: "#contact"
+            href: "#contact",
           }}
         />
       </header>
@@ -45,60 +51,64 @@ export default function Layout() {
               links: [
                 {
                   text: "Web Design",
-                  href: "#services"
+                  href: "#services",
                 },
                 {
                   text: "App Development",
-                  href: "#services"
+                  href: "#services",
                 },
                 {
                   text: "Content Creation",
-                  href: "#services"
+                  href: "#services",
                 },
                 {
                   text: "Media Production",
-                  href: "#services"
-                }
-              ]
+                  href: "#services",
+                },
+              ],
             },
             {
               title: "Agency",
               links: [
                 {
                   text: "Overview",
-                  href: "#home"
+                  href: "#home",
                 },
                 {
                   text: "Portfolio",
-                  href: "#model"
+                  href: "#model",
                 },
                 {
                   text: "Our Process",
-                  href: "#process"
+                  href: "#process",
                 },
                 {
                   text: "Client Voices",
-                  href: "#testimonial"
-                }
-              ]
+                  href: "#testimonial",
+                },
+              ],
             },
             {
               title: "Connect",
               links: [
                 {
                   text: "Start a Project",
-                  href: "#contact"
+                  href: "#contact",
                 },
                 {
                   text: "Frequently Asked",
-                  href: "#faq"
+                  href: "#faq",
                 },
                 {
                   text: "Email us",
-                  href: "#contact"
-                }
-              ]
-            }
+                  href: "#contact",
+                },
+                {
+                  text: "Owner Portal",
+                  href: "/admin",
+                },
+              ],
+            },
           ]}
           copyright="© 2026 Trumble Media. All rights reserved."
         />
