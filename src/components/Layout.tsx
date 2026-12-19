@@ -1,14 +1,8 @@
-import { Outlet, useLocation } from "react-router-dom";
+import { Outlet } from "react-router-dom";
 import NavbarDrift from "@/components/navbars/NavbarDrift";
 import FooterDrift from "@/components/sections/footer/FooterDrift";
 
 export default function Layout() {
-  const location = useLocation();
-
-  if (location.pathname.startsWith("/admin")) {
-    return <Outlet />;
-  }
-
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
@@ -33,7 +27,7 @@ export default function Layout() {
             },
           ]}
           primaryButton={{
-            text: "Start Project",
+            text: "Start Your Project",
             href: "#contact",
           }}
         />
@@ -102,10 +96,6 @@ export default function Layout() {
                 {
                   text: "Email us",
                   href: "#contact",
-                },
-                {
-                  text: "Owner Portal",
-                  href: "/admin",
                 },
               ],
             },
