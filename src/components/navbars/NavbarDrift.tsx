@@ -29,14 +29,14 @@ export default function NavbarDrift({
   useMenuDialog(open, panelRef, () => setOpen(false));
 
   return (
-    <header className={`fixed left-1/2 top-3.5 z-50 w-[min(41.25rem,100%-2*var(--gutter))] -translate-x-1/2 ${className ?? ""}`}>
+    <header className={`fixed left-1/2 top-3.5 z-50 w-[min(44rem,100%-2*var(--gutter))] -translate-x-1/2 ${className ?? ""}`}>
       <div ref={panelRef} className="relative border border-border bg-[color-mix(in_srgb,var(--background)_72%,transparent)] text-foreground backdrop-blur-[14px]">
-        <div className="flex h-[2.875rem] items-center justify-between gap-4 py-[7px] pl-4 pr-[7px]">
+        <div className="flex min-h-[3.25rem] items-center justify-between gap-4 py-2 pl-4 pr-[7px]">
           <a href="#home" className="flex items-center text-[length:var(--text-body)]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.5rem] w-auto max-w-[9rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.25rem] w-auto max-w-[11rem] object-contain" />
             ) : (
-              <TrumbleLogo className="text-[11px] leading-[0.85]" />
+              <TrumbleLogo className="text-base sm:text-lg lg:text-xl leading-[0.85]" />
             )}
           </a>
           <nav aria-label="Main" className="hidden items-center gap-[1.625rem] min-[94.5rem]:flex">
